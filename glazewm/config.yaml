@@ -311,8 +311,8 @@ window_rules:
     match:
       - window_process: { equals: "Spotify" }
       - window_process: { equals: "AIMP" }
-      - window_process: { equals: "chrome" }
-        window_title: { regex: "YouTube Music" }
+      # - window_process: { equals: "chrome" }
+      # window_title: { regex: "YouTube Music" }
 
   - commands: ["move --workspace 12"]
     match:
@@ -476,7 +476,7 @@ keybindings:
       [
         "shell-exec --hide-window pwsh -NoProfile C:/Users/Hugo/.glzr/scripts/DynamicTiling.ps1",
       ]
-    bindings: ["f22+v"]
+    bindings: ["f22+v", "win+up", "win+down", "win+left", "win+right"]
 
   # Change focus from tiling windows -> floating -> fullscreen.
   - commands: ["wm-cycle-focus"]
@@ -586,11 +586,7 @@ keybindings:
     bindings: ["f21+8"]
   - commands: ["focus --workspace 9"]
     bindings: ["f21+9"]
-  - commands: [
-        "focus --workspace 10",
-        # "focus --recent-workspace",
-        # "focus --recent-workspace",
-      ]
+  - commands: ["focus --workspace 10"]
     bindings: ["f21+f1"]
   - commands: ["focus --workspace 11"]
     bindings: ["f21+-", "f21+f2"]
@@ -680,6 +676,8 @@ keybindings:
     bindings: ["f21+shift+f4"]
   - commands: ["move --workspace 14"]
     bindings: ["f21+shift+f5"]
+  - commands: ["move --workspace 15"]
+    bindings: ["f21+shift+f6"]
 
   #  - commands: [ 'move --workspace 99', 'focus --workspace 99' ]
   #    bindings: [ 'f22+t' ]
@@ -719,7 +717,7 @@ keybindings:
 
   - commands:
       [
-        'shell-exec C:\Users\Hugo\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Brave Apps\Gemini.lnk',
+        'shell-exec C:\Users\Hugo\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Brave Apps\ChatGPT.lnk',
         "focus --workspace 3",
       ]
     bindings: ["f21+f22+3"]
@@ -746,13 +744,13 @@ keybindings:
     # Move all windows to the monitors they're bound to
   - commands:
       [
-        shell-exec --hide-window powershell C:\Users\Hugo\.glzr\scripts\ReorganizeWorkspaces.ps1,
+        "shell-exec --hide-window powershell C:/Users/Hugo/.glzr/scripts/ReorganizeWorkspaces.ps1",
       ]
     bindings: ["f22+insert"]
 
   - commands:
       [
-        shell-exec --hide-window powershell C:\Users\Hugo\.glzr\scripts\ReorganizeWorkspaces.ps1,
+        "shell-exec --hide-window powershell C:/Users/Hugo/.glzr/scripts/ReorganizeWorkspaces.ps1",
       ]
     bindings: ["f21+insert"]
 
@@ -764,7 +762,8 @@ keybindings:
     bindings: ["f22+m"]
 
   # Open Mail Client
-  - commands: [shell-exec C:\Users\Hugo\AppData\Local\Mailspring\mailspring.exe]
+  - commands:
+      ["shell-exec C:/Users/Hugo/AppData/Local/Mailspring/mailspring.exe"]
     bindings: ["f21+m"]
 
   # Open Google Keep
