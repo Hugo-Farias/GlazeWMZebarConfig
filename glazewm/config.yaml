@@ -177,6 +177,7 @@ window_rules:
       - window_process: { equals: "Topaz Gigapixel AI" }
       - window_process: { equals: "JDownloader2" }
       - window_process: { equals: "stremio" }
+      - window_process: { equals: "stremio-shell-ng" }
       - window_process: { equals: "WhatsApp" }
       - window_process: { equals: "mailspring" }
       - window_process: { equals: "windhawk" }
@@ -362,6 +363,11 @@ window_rules:
       - window_process: { equals: "8BitDo Ultimate Software V2" }
       - window_process: { equals: "TekkenGame-Win64-Shipping" }
       - window_process: { equals: "TEKKEN 7" }
+      - window_process: { equals: "ng2-avx2" } # Ninja Gaiden 2 Recomp
+      - window_process: { equals: "SpartanPort" } # God of War 3 Recomp
+      - window_process: { equals: "spartanport-probe" } # God of War 3 Recomp
+      - window_process: { equals: "DOOMEternalx64vk" }
+      - window_process: { equals: "MSI-Kombustor-x64" }
 
       # Ignores picture-in-picture windows for browsers.
       # - window_title: { regex: "[Pp]icture.in.[Pp]icture" }
@@ -740,6 +746,12 @@ keybindings:
         'shell-exec C:\Users\Hugo\.glzr\scripts\RestartKanata.bat',
       ]
     bindings: ["f13"]
+
+  - commands:
+      [
+        'shell-exec --hide-window pwsh --NoProfile C:\Users\Hugo\.glzr\scripts\RestartWifi.ps1',
+      ]
+    bindings: ["f14"]
 
     # Move all windows to the monitors they're bound to
   - commands:
