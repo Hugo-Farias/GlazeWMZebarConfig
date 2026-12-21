@@ -367,7 +367,10 @@ window_rules:
       - window_process: { equals: "SpartanPort" } # God of War 3 Recomp
       - window_process: { equals: "spartanport-probe" } # God of War 3 Recomp
       - window_process: { equals: "DOOMEternalx64vk" }
+      - window_process: { equals: "DOOMx64vk" }
       - window_process: { equals: "MSI-Kombustor-x64" }
+      - window_process: { equals: "pwsh" }
+        window_title: { equals: "Restart Wifi" }
 
       # Ignores picture-in-picture windows for browsers.
       # - window_title: { regex: "[Pp]icture.in.[Pp]icture" }
@@ -749,7 +752,7 @@ keybindings:
 
   - commands:
       [
-        'shell-exec --hide-window pwsh --NoProfile C:\Users\Hugo\.glzr\scripts\RestartWifi.ps1',
+        'shell-exec --hide-window pwsh -NoProfile C:\Users\Hugo\.glzr\scripts\RestartWifi.ps1',
       ]
     bindings: ["f14"]
 

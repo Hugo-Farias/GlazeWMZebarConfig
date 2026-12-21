@@ -10,14 +10,12 @@
     {
       "name": "example",
       "htmlPath": "./index.html",
-      "zOrder": "normal",
+      "zOrder": "bottom_most",
       "shownInTaskbar": false,
       "focused": false,
       "resizable": false,
       "transparent": false,
-      "includeFiles": [
-        "**/**"
-      ],
+      "includeFiles": ["**/**"],
       "caching": {
         "defaultDuration": 604800,
         "rules": []
